@@ -1,0 +1,14 @@
+{
+  "epochs": 3,
+  "learning_rate": 0.001,
+  "num_classes": 6,
+  "classes": [
+    "fist",
+    "okay",
+    "palm",
+    "peace",
+    "thumbs_down",
+    "thumbs_up"
+  ],
+  "seed": 42
+}

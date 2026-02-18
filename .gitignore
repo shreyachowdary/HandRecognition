@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Outputs (optional: uncomment to ignore trained artifacts)
+# outputs/checkpoints/
+# outputs/exported_model/
+# outputs/reports/
+
+# Data (optional: uncomment to ignore datasets)
+# data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
